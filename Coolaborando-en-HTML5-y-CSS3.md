@@ -1,0 +1,1 @@
+Para subir contenido a github, usted deberá usar Git.
